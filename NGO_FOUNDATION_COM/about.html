@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NGO Foundation</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="NGO Foundation | A digital platform to obtain DARPAN Unique ID for NPOs under NITI Aayog.">
+  <meta name="keywords" content="NGO, Darpan, NITI Aayog, NPO, Registration, Grant-in-aid, Indian NGOs">
+  <meta name="author" content="NGO Foundation">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="/css/Style.css">
+ 
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="nav-bar">
+      <div class="header-image"><a href="#"><img src="/image/niti.svg" alt="niti_logo"></a></div>
+      <div class="header-image"><a href="#"><img src="/image/ngologo.gif" alt="NGO_logo"></a></div>
+      <div class="header-image"><a href="#"><img src="/image/darpan.svg" alt="darpan_logo"></a></div>
+    </div>
+    <div class="header-text">
+      <div class="header-text_1"><a href="#">Screen Reader Access</a></div>
+      <div class="header-text_1"><a href="#">Skip to Main Content</a></div>
+      <div class="header-Button"><a href="otp.html">Login/Sign Up</a></div>
+      <button class="menu-toggle" onclick="toggleMenu()"><i class="fa fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="Index.html">Home</a>
+    <div class="dropdown">
+      <button>About Us <i class="fa-solid fa-angle-down"></i></button>
+      <div class="dropdown-content">
+        <a href="about.html">About Darpan</a>
+      </div>
+    </div>
+    <a href="npo.html">NPO Directory</a>
+    <a href="Grant.html">Grant-in-aid Portals</a>
+    <a href="#">Blacklisted NPOs</a>
+    <div class="dropdown">
+      <button>Resources <i class="fa-solid fa-angle-down"></i></button>
+      <div class="dropdown-content">
+        <a href="#">Circulars</a>
+        <a href="#">FAQs</a>
+        <a href="#">Guidelines</a>
+      </div>
+    </div>
+    <a href="#">Contact Us</a>
+  </nav>
+
+  <!-- About Banner -->
+  <section>
+    <div class="about">
+      <h2>About Us</h2>
+      <a href="Index.html">Home</a> /
+      <span>About Us</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <img src="/image/about-img.png" alt="About DARPAN">
+    <div class="about-content">
+      <h2>About DARPAN</h2>
+      <p>
+        NPO DARPAN Portal is a platform, wherein Non-Profit Organizations (NPOs),
+        can register themselves to obtain a Unique Identity Number. This number is
+        mandatory for all NPOs who are seeking grants from the Ministries/Departments
+        of Government of India, All the States/UT. As per the Prevention of Money
+        Laundering (Maintenance of Records) Amendment Rules, 2023, all Financial
+        Institutes have been mandated to ensure NPO DARPAN Unique ID for NPOs for
+        opening and operating accounts in any Bank. Similarly, DARPAN Unique ID is
+        also required for registration/renewal of Foreign Contribution Regulation
+        Act (FCRA), seeking tax exemptions under 80-G of Income Tax.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <ul>
+      <li><a href="#">Terms of Use</a></li>
+      <li><a href="#">Privacy Policy</a></li>
+      <li><a href="#">Copyright Policy</a></li>
+      <li><a href="#">Linking Policy</a></li>
+      <li><a href="#">Link to us</a></li>
+      <li><a href="#">Site Map</a></li>
+      <li><a href="#">FAQs</a></li>
+    </ul>
+
+    <div class="copyright">
+      Copyright © 2025 ngodarpan.gov.in
+    </div>
+    <div class="update-info">
+      Last Updated On : 03-09-2025 | Visitor Counter : 2233367
+    </div>
+
+    <button class="scroll-top" onclick="window.scrollTo({top:0, behavior:'smooth'});">↑</button>
+  </footer>
+
+  <!-- JS for Mobile Menu -->
+  <script>
+    function toggleMenu() {
+      document.getElementById("navbar").classList.toggle("active");
+    }
+  </script>
+
+</body>
+
+</html>
